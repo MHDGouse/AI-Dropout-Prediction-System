@@ -1,0 +1,47 @@
+step to run this project   : 
+AI_Drop_Project>python -m venv venv
+
+venv\Scripts\activate
+
+pip install pandas numpy scikit-learn xgboost shap matplotlib
+
+>python dataset_generator.py
+Dataset Created Successfully!
+
+
+>python train_model.py
+Accuracy: 1.0
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00        79
+           1       1.00      1.00      1.00       161
+
+    accuracy                           1.00       240
+   macro avg       1.00      1.00      1.00       240
+weighted avg       1.00      1.00      1.00       240
+
+
+>python explain_model.py
+we get graph as output
+
+
+
+>python counselling.py
+Student Data:
+ GPA                     2.15
+Attendance             50.00
+Backlogs                5.00
+Stress_Level            1.00
+Sleep_Hours             3.90
+Family_Income       18865.00
+Scholarship             1.00
+LMS_Logins            101.00
+Assignment_Delay        6.00
+Peer_Score              9.00
+Dropout                 1.00
+Name: 10, dtype: float64
+
+Recommended Counselling Actions:
+['Academic mentorship & remedial classes', 'Attendance monitoring & parental contact']
+
+
